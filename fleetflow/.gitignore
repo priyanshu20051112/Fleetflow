@@ -18,6 +18,7 @@ instance/
 .env
 .env.*
 *.env
+!.env.example
 
 # SQLite database files
 *.db
